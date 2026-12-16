@@ -55,6 +55,6 @@ I’m writing *Survival of the Sovereign*, a series about why open technology wi
 
 *Acts IV and V are forthcoming.*
 
-[![The Sovereign Shall Inherit the Earth — a flying vehicle crosses an indigo city between two refinery flames](https://substack-post-media.s3.amazonaws.com/public/images/3fe16b31-5cfa-4c14-8da3-06b92d0ae70c_1536x1024.png)](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)
+[![The Sovereign Shall Inherit the Earth — a flying vehicle above a painted city, with a red-orange title and gold 2027](assets/the-sovereign-2027.png)](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)
 
 [Full series guide](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series) · [Subscribe to The Ecosystem Operator](https://ecosystemoperator.substack.com/subscribe) for my writing and updates.
