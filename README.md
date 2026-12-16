@@ -20,7 +20,7 @@ I built this so you can create your own `profile.md`, using `benohanlon.md` as a
 
 **[Create your own profile.md](https://github.com/benohanlon/profile-md-template#make-your-own)** · [Try my worked example](https://benohanlon.md/)
 
-[![Open Ben’s Choose Your Own Adventure — Journey to the Centre of the Problem](https://benohanlon.md/assets/adventure-square-safe-social.jpg)](https://benohanlon.md/)
+[![Ask your LLM about benohanlon.md — Journey to the Centre of the Problem](https://benohanlon.md/assets/ask-benohanlon-social.jpg)](https://benohanlon.md/)
 
 **Ask your AI about my work.** Visit [benohanlon.md](https://benohanlon.md/) and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.
 
@@ -28,7 +28,7 @@ I built this so you can create your own `profile.md`, using `benohanlon.md` as a
 
 ### Sovereign Harness
 
-[![Sovereign Harness banner with a teal eye and the words ‘There’s something in you that the world needs’](https://raw.githubusercontent.com/benohanlon/ooda-harness/main/assets/sovereign-ooda-cover.jpg)](https://sovereignharness.io/)
+[![Sovereign Harness — a painted eye with the words ‘There’s something in you that the world needs’ reflected in gold](https://sovereignharness.io/assets/sovereign-harness-painted-share-v3.jpg)](https://sovereignharness.io/)
 
 I’m building Sovereign Harness, a personal AI operating system and second brain. Run a team of specialist agents and keep your context, prompts, workflows and working memory in a private repository you control. You can switch models without rebuilding how you work.
 
@@ -36,7 +36,7 @@ The example **profile packs** show how to assemble that team. Each pairs a publi
 
 **[Create your own private harness](https://github.com/benohanlon/sovereign-harness-template)**. Choose **Use this template** and set your copy to **Private**.
 
-[![Six rotating Sovereign Harness profile cards](https://raw.githubusercontent.com/benohanlon/ooda-harness/main/assets/roles/profile-packs.gif)](https://sovereignharness.io/#profile-packs)
+[![Explore six Sovereign Harness roles on rotating sleeved cards with a numbered camera dial](https://raw.githubusercontent.com/benohanlon/ooda-harness/main/assets/roles/profile-packs.gif)](https://sovereignharness.io/#profile-packs)
 
 [Explore the shared OODA Harness](https://github.com/benohanlon/ooda-harness).
 
@@ -55,6 +55,6 @@ I’m writing *Survival of the Sovereign*, a series about why open technology wi
 
 *Acts IV and V are forthcoming.*
 
-[![Animated artwork from The Event Horizon, Act III of Survival of the Sovereign](https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/writing/assets/the-event-horizon/01.gif)](https://ecosystemoperator.substack.com/p/the-event-horizon)
+[![The Sovereign Shall Inherit the Earth — a flying vehicle crosses an indigo city between two refinery flames](https://substack-post-media.s3.amazonaws.com/public/images/3fe16b31-5cfa-4c14-8da3-06b92d0ae70c_1536x1024.png)](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)
 
 [Full series guide](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series) · [Subscribe to The Ecosystem Operator](https://ecosystemoperator.substack.com/subscribe) for my writing and updates.
