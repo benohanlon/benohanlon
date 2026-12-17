@@ -20,9 +20,9 @@ I built this so you can create your own `profile.md`, using `benohanlon.md` as a
 
 **[Create your own profile.md](https://github.com/benohanlon/profile-md-template#make-your-own)** · [Try my worked example](https://benohanlon.md/)
 
-[![Ask your LLM about benohanlon.md — Journey to the Centre of the Problem](https://benohanlon.md/assets/ask-benohanlon-social.jpg)](https://benohanlon.md/)
+[![Explore benohanlon.md in your AI chat — Journey to the Centre of the Problem](https://benohanlon.md/assets/explore-benohanlon.jpg)](https://benohanlon.md/)
 
-**Ask your AI about my work.** Visit [benohanlon.md](https://benohanlon.md/) and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.
+In your AI chat, type **Explore [benohanlon.md](https://benohanlon.md/)** and choose where to start. You can also [play in your browser](https://benohanlon.md/adventure.html).
 
 ---
 
