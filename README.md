@@ -2,15 +2,17 @@
 
 I solve **growth, adoption and distribution** problems in **deep tech**. I build teams that extend their capabilities beyond headcount by activating ecosystems. That means getting developers building, operators running the infrastructure and partners bringing it to market.
 
-I built Input Output’s ecosystem function as we built Cardano into an open financial operating system. I grew the independent validator network and brought infrastructure engineers and application developers together. The network grew from 175 to 3,000+ validators. Cardano went from testnet to #3 by market cap.
+I built and led Input Output’s ecosystem team from IC to 10. We took Cardano from testnet to #3 by market cap. I brought infrastructure engineers and application developers together as the network grew from 175 testnet validators to 3K+ operational stake pools. As Input Output evolved into a venture studio, I built a shared ecosystem function to support independently led ventures.
 
-We moved Cardano’s governance onchain. I led Input Output’s ecosystem work on the constitution, convened workshops and built the DRep Forum a year before it was needed. We built what was arguably the world’s largest DAO by population, participation and treasury size. The community took stewardship of the network’s treasury.
+My team built Cardano’s governance community, which grew to over 1K active voters. I led Input Output’s ecosystem work on the constitution, convened workshops and built the DRep Forum a year before it was needed. Forum participants represented over 70% of voting power. The community took stewardship of a treasury later valued at $1.3B.
 
-**We built our customer, who then chose to pay us. Proving the commercial value in open source.**
+**We built our customer, who then chose to pay us.** The community chose to fund continued work, proving the commercial value of open source.
 
-I led the continuity campaign. The community approved about ₳195 million across five proposals, including ₳123.7 million for research and core engineering.
+I led the continuity campaign. The community approved about ₳195 million across five proposals, including ₳123.7 million for research and core engineering. At August 2025 prices, those figures were approximately $190M and $119M respectively.
 
-I then launched stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system we built. At RealFi, I led community and partner activation for the mainnet launch. I designed and launched the Stake Pool Operator Accelerator to bring in early users through the validator network we built.
+At RealFi, we built stablecoin infrastructure and real-world assets backed by private credit on Cardano, the open financial operating system we’d created at Input Output. I led community and partner activation. I designed and launched the Stake Pool Operator Accelerator so validators could bring their delegators into the testnet. By July 2026, 102 operators had registered and we’d onboarded 91.
+
+We launched on Cardano mainnet on 1 October 2026. RealFi reached $5M+ in total value locked after that launch. We launched on [Ethereum on 10 December 2026](https://realfi.co/blog/realfi-is-live-on-evm).
 
 ## Projects
 
@@ -30,7 +32,7 @@ In your AI chat, type **Explore [benohanlon.md](https://benohanlon.md/)** and ch
 
 [![Sovereign Harness — a painted eye with the words ‘There’s something in you that the world needs’ reflected in gold](https://sovereignharness.io/assets/sovereign-harness-painted-share-v3.jpg)](https://sovereignharness.io/)
 
-I’m building Sovereign Harness, a personal AI operating system and second brain. Run a team of specialist agents and keep your context, prompts, workflows and working memory in a private repository you control. You can switch models without rebuilding how you work.
+I’m building Sovereign Harness, a personal AI operating system and second brain. It’s in public alpha. Run a team of specialist agents and keep your context, prompts, workflows and working memory in a private repository you control. You can switch models without rebuilding how you work.
 
 The example **profile packs** show how to assemble that team. Each pairs a public OODA role with a private sleeve for your goals, knowledge and ways of working. Start with one role. Add others as the work calls for them.
 
