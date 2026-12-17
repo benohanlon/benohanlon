@@ -2,7 +2,7 @@
 
 I solve **growth, adoption and distribution** problems in **deep tech**. I build teams that extend their capabilities beyond headcount by activating ecosystems. That means getting developers building, operators running the infrastructure and partners bringing it to market.
 
-I built and led Input Output’s ecosystem team from IC to 10. We took Cardano from testnet to #3 by market cap. I brought infrastructure engineers and application developers together as the network grew from 175 testnet validators to 3K+ operational stake pools. As Input Output evolved into a venture studio, I built a shared ecosystem function to support independently led ventures.
+I built Input Output’s ecosystem function from scratch, growing it from just me to a team of ten. We took a cryptocurrency from testnet to #3 by market cap as we built Cardano into an open financial operating system. I brought infrastructure engineers and application developers together as the network grew from 175 testnet validators to 3K+ operational stake pools. As Input Output evolved into a venture studio, I built a shared ecosystem function to support independently led ventures.
 
 My team built Cardano’s governance community, which grew to over 1K active voters. I led Input Output’s ecosystem work on the constitution, convened workshops and built the DRep Forum a year before it was needed. Forum participants represented over 70% of voting power. The community took stewardship of a treasury later valued at $1.3B.
 
