@@ -22,7 +22,7 @@ I built this so you can create your own `profile.md`, using `benohanlon.md` as a
 
 **[Create your own profile.md](https://github.com/benohanlon/profile-md-template#make-your-own)** · [Try my worked example](https://benohanlon.md/)
 
-[![Explore benohanlon.md in your AI chat — Journey to the Centre of the Problem](https://benohanlon.md/assets/explore-benohanlon.jpg)](https://benohanlon.md/)
+[![Ask your AI to explore benohanlon.md](https://benohanlon.md/assets/explore-passage.png)](https://benohanlon.md/)
 
 In your AI chat, type **Explore [benohanlon.md](https://benohanlon.md/)** and choose where to start. You can also [play in your browser](https://benohanlon.md/adventure.html).
 
